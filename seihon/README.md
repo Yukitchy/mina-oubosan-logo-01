@@ -11,3 +11,4 @@
 
 一致確認: `shasum -a 256 -c SHA256SUMS`
 懸賞Bot本体（yuki-srv ~/workspace/kensho-bot/）へは、ここから同じファイルをコピーして使う。
+| oubosan-lockup-t.png / oubosan-icon-t.png | 外側の白だけ抜いた透過版（サイト用・形は不変） | ~/mina-oubosan-site-01/tools/clear.py |
